@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link
+      rel="icon"
+      href="favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <title>QR code generator | devChallenges.io</title>
+  </head>
+  <body>
+    <main id="url-input">
+      <header>
+        <img src="Logo.svg" alt="">
+      </header>
+<form >
+  <div class="input-group">
+    <input type="text" 
+    id="website"
+    name="website"
+    placeholder="Enter an url"  
+    required>
+    <button id="qr-btn" type="submit" >QR code</button>
+    </div>
+</form>
+</main>
+<div id="main-content">
+  <div class="second-logo">
+    <img src="Logo-small.svg" alt="">
+  </div>
+  
+    <div id="qrcode">
+
+    </div>
+    <div class="option-group">
+    <button id="btn-download">Download
+      <img src="Load_circle_duotone.svg"
+            alt="circle_duotone.svg">
+    </button>
+    
+    <button id="share-btn" type="">Share
+      <img src="link_alt.svg" alt="link_alt.svg">
+    </button>
+    </div>
+</div>
+<script src="script.js"></script>
+    
+
+    </div>
+  </body>
+</html>
